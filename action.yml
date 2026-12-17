@@ -11,6 +11,6 @@ outputs:
   result:
     description: 'output of the sum of the 2 numbers'
 runs:
-  using: 'node20'
+  using: 'node24'
   main: 'dist/index.js'
   

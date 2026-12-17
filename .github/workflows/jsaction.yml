@@ -1,0 +1,18 @@
+name: jsaction
+
+on:
+  push:
+
+jobs:
+  test-js-action:
+    name: job to test the JS Action
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkouy@v7
+      - uses: ./
+        id: jsAction
+        with:
+          number1: 4
+          number2: 2
+      - run: echo ${{ steps.jsAction.outputs.result }}
+

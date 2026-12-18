@@ -19,8 +19,8 @@
   },
   "homepage": "https://github.com/ubergeek24/lesson7js#readme",
   "dependencies": {
-    "@actions/core": "1.11.1",
-    "@actions/github": "6.0.1"
+    "@actions/core": "^1.11.1",
+    "@actions/github": "^6.0.1"
   },
   "devDependencies": {
     "@vercel/ncc": "^0.45.1"
